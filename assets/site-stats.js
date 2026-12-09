@@ -1,6 +1,6 @@
 (() => {
   // Set to your verified GoatCounter HTTPS site origin; leave empty until configured.
-  const GOATCOUNTER_SITE = "";
+  const GOATCOUNTER_SITE = "https://samakeyo.goatcounter.com";
   if (!/^https:\/\/[a-z0-9-]+\.goatcounter\.com$/i.test(GOATCOUNTER_SITE)) return;
   const script = document.createElement("script");
   script.async = true;
